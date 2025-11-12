@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body>
+  <header class=" container-fluid sticky-top">
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a href="" class="navbar-brand">
+          <img src="assets/logo.svg" style="width: 60px;" alt="">
+        </a>
+        <button class="navbar-toggler" data-bs-target="#menu" data-bs-toggle="collapse">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a href="" class="nav-link">Home</a>
+            </li>
+            <li class="nav-item">
+              <a href="" class="nav-link">About</a>
+            </li>
+            <li class="nav-item">
+              <a href="" class="nav-link">Products</a>
+            </li>
+            <li class="nav-item">
+              <a href="" class="nav-link">Services</a>
+            </li>
+            <li class="nav-item">
+              <a href="" class="nav-link">Contact US</a>
+            </li>
+            <li class="nav-item">
+              <a href="#more" data-bs-toggle="offcanvas" class="nav-link">More</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+
+  <!--Offcanvas Starts Here-->
+  <div class="offcanvas offcanvas-end" id="more" data-bs-backdrop="static">
+    <div class="offcanvas-header">
+      <h3>Follow For More</h3>
+      <button class="btn-close" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body">
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab quis modi nesciunt, ut dignissimos laborum odio ea
+        commodi nostrum soluta quia qui exercitationem, magnam adipisci labore sed cum sapiente eos. Lorem ipsum dolor
+        sit amet consectetur adipisicing elit. Quia, obcaecati accusantium eaque voluptas autem sequi molestiae libero
+        repudiandae illum animi itaque perferendis! Corrupti odio veritatis sint totam omnis suscipit placeat?</p>
+    </div>
+  </div>
+  <!--Offcanvas Ends Here-->
+
+
+  <section class="container-fluid p-0" data-aos="fade-up" data-aos-duration="1000">
+    <div class="carousel slide" data-bs-ride="carousel" id="mainSlider">
+      <div class="carousel-indicators">
+        <button data-bs-target="#mainSlider" data-bs-slide-to="0" class="active"></button>
+        <button data-bs-target="#mainSlider" data-bs-slide-to="1"></button>
+        <button data-bs-target="#mainSlider" data-bs-slide-to="2"></button>
+      </div>
+      <div class=" carousel-inner">
+        <div class="carousel-item active">
+          <div class="banner1">
+            <h2>Innovation in Every Detail</h2>
+            <p>Designed for tomorrow, engineered for today.</p>
+            <p>From intelligent driver assistance to cutting-edge electric technology, BMW redefines what’s
+              possible behind the wheel.</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="banner2">
+            <h2>The Ultimate Driving Machine</h2>
+            <p>Experience power, precision, and performance like never before.</p>
+            <p>Step into a world where engineering excellence meets pure driving pleasure — that’s the BMW
+              way.</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="banner3">
+            <h2>Luxury Meets Performance</h2>
+            <p>Crafted with elegance. Driven by passion.</p>
+            <p>Every BMW interior blends comfort, craftsmanship, and innovation — creating an experience
+              beyond ordinary driving.</p>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" data-bs-target="#mainSlider" data-bs-slide="prev">
+        <span class=" carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" data-bs-target="#mainSlider" data-bs-slide="next">
+        <span class=" carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </section>
+  <section class="container py-5">
+    <div class="row">
+      <div class="col-lg-8" data-aos="fade-right" data-aos-duration="3000">
+        <h2>The Ultimate Driving Machine</h2>
+        <p>For over a century, BMW (Bayerische Motoren Werke AG) has stood for performance, innovation, and
+          craftsmanship. Founded in 1916 in Munich, Germany, BMW began as an aircraft engine manufacturer and
+          has evolved into one of the world’s leading premium automobile and motorcycle brands.</p>
+        <p>Every BMW vehicle is the result of visionary design, precision engineering, and a relentless pursuit
+          of perfection. From the roar of the engine to the elegance of the interior, every detail reflects
+          our passion for driving.</p>
+      </div>
+      <div class="col-lg-4" data-aos="fade-left" data-aos-duration="3000">
+        <img src="assets/bmw_cars.jpg" class="w-100" alt="">
+      </div>
+    </div>
+  </section>
+  <section class=" container text-center py-5">
+    <h2 class="mb-5">Our philosophy revolves around three core principles</h2>
+    <div class="row">
+      <div class=" col-md-6 col-lg-4">
+        <div class="card">
+          <div class="cardImg">
+            <img src="assets/performance.jpg" alt="">
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Performance</h5>
+            <p>Delivering power and control through advanced engineering.</p>
+            <button data-bs-target="#knowmore" data-bs-toggle="modal" class="btn btn-primary">Know
+              More</button>
+            <button data-bs-target="#enquiry" data-bs-toggle="modal" class="btn btn-success">Enquiry Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card">
+          <div class="cardImg">
+            <img src="assets/innovation.jpg" alt="">
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Innovation</h5>
+            <p>Integrating cutting-edge technology to redefine modern mobility.</p>
+            <button data-bs-target="#knowmore" data-bs-toggle="modal" class="btn btn-primary">Know
+              More</button>
+            <button data-bs-target="#enquiry" data-bs-toggle="modal" class="btn btn-success">Enquiry Now</button>
+
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card">
+          <div class="cardImg">
+            <img src="assets/luxury.avif" alt="">
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Luxury</h5>
+            <p>Crafting interiors that combine comfort, elegance, and functionality.</p>
+            <button data-bs-target="#knowmore" data-bs-toggle="modal" class="btn btn-primary">Know
+              More</button>
+            <button data-bs-target="#enquiry" data-bs-toggle="modal" class="btn btn-success">Enquiry Now</button>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--Know More Modal Starts Here-->
+  <div class="modal fade" id="knowmore" data-bs-backdrop="static">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">BMW || Performance || Innovation || Luxury</h5>
+          <button class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <img src="assets/performance.jpg" class="w-100" alt="">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur consectetur eos, assumenda
+            molestias veniam obcaecati ex ullam quo ratione officia magni consequatur odio, omnis minus
+            placeat eligendi quia iure dolore!</p>
+        </div>
+        <div class="modal-footer"></div>
+      </div>
+    </div>
+  </div>
+  <!--Modal Ends Here-->
+
+  <!--Enquiry Modal Starts Here-->
+  <div class="modal fade" id="enquiry" data-bs-backdrop="static">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">One step closer !</h5>
+          <button class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <form action="">
+            <div class="row">
+              <div class="col-lg-6">
+                <div class="form-floating mb-3">
+                  <input type="text" placeholder="" class="form-control" name="" id="">
+                  <label for="">Name</label>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="form-floating mb-3">
+                  <input type="text" placeholder="" class="form-control" name="" id="">
+                  <label for="">Mobile Number</label>
+                </div>
+              </div>
+            </div>
+
+
+            <div class="form-floating mb-3">
+              <input type="text" placeholder="" class="form-control" name="" id="">
+              <label for="">Email Address</label>
+            </div>
+            <select name="" id="" class=" form-select mb-3">
+              <option value="">Choose Car</option>
+              <option value="">Choose Car</option>
+              <option value="">Choose Car</option>
+              <option value="">Choose Car</option>
+            </select>
+            <input type="submit" class="form-control text-bg-success" name="" id="">
+
+          </form>
+        </div>
+        <div class="modal-footer"></div>
+      </div>
+    </div>
+  </div>
+  <!--Modal Ends Here-->
+
+  <!-- BMW Products Section -->
+  <section class="py-5 bg-light" id="models">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold text-uppercase">Explore Our BMW Lineup</h2>
+        <p class="text-muted">Discover a range of luxury sedans, sporty SUVs, and all-electric models — engineered for
+          performance, comfort, and innovation.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- BMW 3 Series -->
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100">
+            <img src="images/bmw-3series.jpg" class="card-img-top" alt="BMW 3 Series">
+            <div class="card-body">
+              <h5 class="card-title">BMW 3 Series</h5>
+              <p class="text-primary small">The Perfect Sports Sedan</p>
+              <p class="card-text">Dynamic, stylish, and efficient — the BMW 3 Series delivers precise handling,
+                advanced connectivity, and timeless design.</p>
+              <ul class="small">
+                <li>Turbocharged performance</li>
+                <li>Sporty interior with ambient lighting</li>
+                <li>BMW Intelligent Personal Assistant</li>
+              </ul>
+              <a href="#" class="btn btn-outline-dark btn-sm">Learn More</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- BMW 5 Series -->
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100">
+            <img src="images/bmw-5series.jpg" class="card-img-top" alt="BMW 5 Series">
+            <div class="card-body">
+              <h5 class="card-title">BMW 5 Series</h5>
+              <p class="text-primary small">Executive Elegance, Powerful Performance</p>
+              <p class="card-text">A masterpiece of sophistication and technology. The BMW 5 Series blends luxurious
+                comfort with commanding road presence.</p>
+              <ul class="small">
+                <li>Adaptive LED Headlights</li>
+                <li>Gesture Control & Digital Key</li>
+                <li>Efficient mild-hybrid technology</li>
+              </ul>
+              <a href="#" class="btn btn-outline-dark btn-sm">Explore Model</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- BMW X5 -->
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100">
+            <img src="images/bmw-x5.jpg" class="card-img-top" alt="BMW X5">
+            <div class="card-body">
+              <h5 class="card-title">BMW X5</h5>
+              <p class="text-primary small">Luxury Meets Adventure</p>
+              <p class="card-text">The BMW X5 combines SUV versatility with premium craftsmanship. Designed for power,
+                comfort, and confidence on any terrain.</p>
+              <ul class="small">
+                <li>All-Wheel Drive (xDrive)</li>
+                <li>Panoramic Glass Roof</li>
+                <li>Advanced safety and comfort features</li>
+              </ul>
+              <a href="#" class="btn btn-outline-dark btn-sm">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- BMW i4 -->
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100">
+            <img src="images/bmw-i4.jpg" class="card-img-top" alt="BMW i4">
+            <div class="card-body">
+              <h5 class="card-title">BMW i4 (Electric)</h5>
+              <p class="text-primary small">100% Electric. 100% BMW.</p>
+              <p class="card-text">Experience emission-free driving with the BMW i4 — a Gran Coupé that combines
+                electric performance with dynamic design.</p>
+              <ul class="small">
+                <li>Up to 590 km electric range</li>
+                <li>Fast-charging capability</li>
+                <li>BMW eDrive technology</li>
+              </ul>
+              <a href="#" class="btn btn-outline-dark btn-sm">Discover BMW i4</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- BMW 7 Series -->
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100">
+            <img src="images/bmw-7series.jpg" class="card-img-top" alt="BMW 7 Series">
+            <div class="card-body">
+              <h5 class="card-title">BMW 7 Series</h5>
+              <p class="text-primary small">Redefining Luxury</p>
+              <p class="card-text">The flagship of BMW luxury — where craftsmanship meets innovation. The 7 Series sets
+                new standards in comfort, technology, and performance.</p>
+              <ul class="small">
+                <li>Executive Lounge Seating</li>
+                <li>Theatre Screen Display</li>
+                <li>Hybrid and Electric options</li>
+              </ul>
+              <a href="#" class="btn btn-outline-dark btn-sm">View 7 Series</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- BMW M Series -->
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100">
+            <img src="images/bmw-mseries.jpg" class="card-img-top" alt="BMW M Series">
+            <div class="card-body">
+              <h5 class="card-title">BMW M Series</h5>
+              <p class="text-primary small">Born for the Track. Built for the Road.</p>
+              <p class="card-text">The BMW M lineup delivers motorsport DNA in every detail. Unleash raw power and
+                precision with models like the M3, M4, and M5.</p>
+              <ul class="small">
+                <li>M TwinPower Turbo Engines</li>
+                <li>Adaptive M Suspension</li>
+                <li>Signature aerodynamic design</li>
+              </ul>
+              <a href="#" class="btn btn-outline-dark btn-sm">Explore M Models</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Closing Line -->
+      <div class="text-center mt-5">
+        <p class="text-muted">From everyday elegance to electrifying innovation — there’s a BMW built for every passion
+          and purpose.</p>
+        <h5 class="fw-bold">Experience Sheer Driving Pleasure.</h5>
+      </div>
+    </div>
+  </section>
+  <!-- =========================
+       BMW FOOTER SECTION
+========================= -->
+  <footer class="text-bg-dark  pt-5 pb-4 mt-5">
+    <div class="container text-md-left">
+      <div class="row text-md-left">
+
+        <!-- About -->
+        <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+          <h5 class="text-uppercase mb-4 fw-bold text-white">BMW</h5>
+          <p class="text-muted">
+            For over a century, BMW has redefined performance, innovation, and luxury.
+            Experience the power, precision, and passion that make every drive unforgettable.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+          <h6 class="text-uppercase mb-4 fw-bold text-white">Quick Links</h6>
+          <p><a href="index.html" class="text-muted text-decoration-none">Home</a></p>
+          <p><a href="about.html" class="text-muted text-decoration-none">About BMW</a></p>
+          <p><a href="models.html" class="text-muted text-decoration-none">Models</a></p>
+          <p><a href="contact.html" class="text-muted text-decoration-none">Contact</a></p>
+        </div>
+
+        <!-- Customer Support -->
+        <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3">
+          <h6 class="text-uppercase mb-4 fw-bold text-white">Customer Support</h6>
+          <p><a href="#" class="text-muted text-decoration-none">Book a Test Drive</a></p>
+          <p><a href="#" class="text-muted text-decoration-none">Find a Showroom</a></p>
+          <p><a href="#" class="text-muted text-decoration-none">Service & Maintenance</a></p>
+          <p><a href="#" class="text-muted text-decoration-none">Privacy Policy</a></p>
+        </div>
+
+        <!-- Contact -->
+        <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
+          <h6 class="text-uppercase mb-4 fw-bold text-white">Contact</h6>
+          <p><i class="bi bi-geo-alt-fill me-2"></i> Gurugram, Haryana, India</p>
+          <p><i class="bi bi-envelope-fill me-2"></i> info@bmw.in</p>
+          <p><i class="bi bi-telephone-fill me-2"></i> +91 1800 102 2269</p>
+
+          <div class="mt-3">
+            <a href="#" class="text-light me-3 fs-5"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="text-light me-3 fs-5"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="text-light me-3 fs-5"><i class="bi bi-youtube"></i></a>
+            <a href="#" class="text-light fs-5"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <hr class="mt-4 text-secondary" />
+
+      <div class="row align-items-center">
+        <div class="col-md-8 col-lg-8">
+          <p class="text-muted mb-0">
+            © 2025 BMW India. All Rights Reserved. | <span class="text-white">The Ultimate Driving Machine</span>
+          </p>
+        </div>
+        <div class="col-md-4 col-lg-4 text-md-end mt-3 mt-md-0">
+          <a href="#" class="btn btn-outline-light btn-sm">Back to Top</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+
+</html>
